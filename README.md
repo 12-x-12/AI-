@@ -1,2 +1,20 @@
-# AI-
-WordPilot 是一个 AI 自定义生词学习智能体。它面向学生真实英语学习场景，用户可以把试卷、听写、课本、阅读或作业中遇到的生词上传进来。系统会基于单词、原句和来源类型生成智能单词卡、语境造句、测验、错因诊断和个性化复习计划。技术上采用 FastAPI + Vue 前后端分离架构，后端封装 LLM 服务层，并保留 fallback 机制保证演示稳定。
+# WordPilot Frontend
+
+Vue 3 + Vite 前端。三栏布局：左侧任务管理，中间生词上传与单词卡，右侧统计 / 造句 / 测验 / 诊断 / 复习。
+
+## 启动
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+打开 http://localhost:5173 。开发服务器已将 `/api` 代理到后端 `http://localhost:8000`，请先启动后端。
+
+## 构建
+
+```bash
+npm run build
+npm run preview
+```
